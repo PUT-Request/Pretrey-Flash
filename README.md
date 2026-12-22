@@ -6,4 +6,4 @@ Go backend + Next.js static export. SQLite, hashcash spam protection, markdown, 
 
 ## License
 
-Source Available License — non-commercial use only. See [LICENSE](LICENSE) for details.
+Custom source-available license with strict Claude/Anthropic exclusion. See [LICENSE](LICENSE). Existing commercial-use restrictions, prior grants, and third-party terms remain unchanged. Non-commercial use only.
